@@ -1,0 +1,258 @@
+{
+  "season": 2026,
+  "round": 22,
+  "race": "Qatar Grand Prix",
+  "stage": "post",
+  "race_start": "2026-11-29T16:00:00+00:00",
+  "saved_at": "2026-11-29T00:08:05+00:00",
+  "model_version": "1",
+  "data_through": "2026-21",
+  "drivers": [
+    {
+      "driver": "russell",
+      "team": "mercedes",
+      "win": 0.2562,
+      "podium": 0.61595,
+      "points": 0.8924,
+      "dnf": 0.10745,
+      "expected": 4.679
+    },
+    {
+      "driver": "antonelli",
+      "team": "mercedes",
+      "win": 0.18555,
+      "podium": 0.51455,
+      "points": 0.898,
+      "dnf": 0.09972,
+      "expected": 5.09
+    },
+    {
+      "driver": "norris",
+      "team": "mclaren",
+      "win": 0.1345,
+      "podium": 0.4095,
+      "points": 0.91755,
+      "dnf": 0.06715,
+      "expected": 5.36
+    },
+    {
+      "driver": "piastri",
+      "team": "mclaren",
+      "win": 0.0746,
+      "podium": 0.2431,
+      "points": 0.8454,
+      "dnf": 0.07782,
+      "expected": 6.993
+    },
+    {
+      "driver": "max_verstappen",
+      "team": "red_bull",
+      "win": 0.07515,
+      "podium": 0.2475,
+      "points": 0.8354,
+      "dnf": 0.09583,
+      "expected": 7.129
+    },
+    {
+      "driver": "hadjar",
+      "team": "red_bull",
+      "win": 0.0578,
+      "podium": 0.1952,
+      "points": 0.77975,
+      "dnf": 0.10455,
+      "expected": 7.932
+    },
+    {
+      "driver": "leclerc",
+      "team": "ferrari",
+      "win": 0.05385,
+      "podium": 0.1806,
+      "points": 0.75225,
+      "dnf": 0.1146,
+      "expected": 8.257
+    },
+    {
+      "driver": "hamilton",
+      "team": "ferrari",
+      "win": 0.0402,
+      "podium": 0.14025,
+      "points": 0.71815,
+      "dnf": 0.06715,
+      "expected": 8.486
+    },
+    {
+      "driver": "arvid_lindblad",
+      "team": "rb",
+      "win": 0.02135,
+      "podium": 0.08185,
+      "points": 0.528,
+      "dnf": 0.11205,
+      "expected": 10.557
+    },
+    {
+      "driver": "lawson",
+      "team": "rb",
+      "win": 0.01725,
+      "podium": 0.0708,
+      "points": 0.4755,
+      "dnf": 0.11161,
+      "expected": 11.088
+    },
+    {
+      "driver": "gasly",
+      "team": "alpine",
+      "win": 0.01475,
+      "podium": 0.05115,
+      "points": 0.368,
+      "dnf": 0.11978,
+      "expected": 12.178
+    },
+    {
+      "driver": "colapinto",
+      "team": "alpine",
+      "win": 0.0092,
+      "podium": 0.0358,
+      "points": 0.283,
+      "dnf": 0.1266,
+      "expected": 13.225
+    },
+    {
+      "driver": "bortoleto",
+      "team": "audi",
+      "win": 0.0097,
+      "podium": 0.0349,
+      "points": 0.2718,
+      "dnf": 0.13253,
+      "expected": 13.399
+    },
+    {
+      "driver": "bearman",
+      "team": "haas",
+      "win": 0.0097,
+      "podium": 0.0379,
+      "points": 0.28135,
+      "dnf": 0.15415,
+      "expected": 13.405
+    },
+    {
+      "driver": "hulkenberg",
+      "team": "audi",
+      "win": 0.00915,
+      "podium": 0.0336,
+      "points": 0.2591,
+      "dnf": 0.11046,
+      "expected": 13.472
+    },
+    {
+      "driver": "rafael_camara",
+      "team": "haas",
+      "win": 0.00595,
+      "podium": 0.024,
+      "points": 0.2022,
+      "dnf": 0.11282,
+      "expected": 14.339
+    },
+    {
+      "driver": "sainz",
+      "team": "williams",
+      "win": 0.00595,
+      "podium": 0.02105,
+      "points": 0.17645,
+      "dnf": 0.11001,
+      "expected": 14.732
+    },
+    {
+      "driver": "alonso",
+      "team": "aston_martin",
+      "win": 0.0059,
+      "podium": 0.0167,
+      "points": 0.13235,
+      "dnf": 0.15248,
+      "expected": 15.757
+    },
+    {
+      "driver": "albon",
+      "team": "williams",
+      "win": 0.00475,
+      "podium": 0.01605,
+      "points": 0.13695,
+      "dnf": 0.18138,
+      "expected": 15.825
+    },
+    {
+      "driver": "stroll",
+      "team": "aston_martin",
+      "win": 0.0032,
+      "podium": 0.0117,
+      "points": 0.0981,
+      "dnf": 0.19335,
+      "expected": 16.645
+    },
+    {
+      "driver": "perez",
+      "team": "cadillac",
+      "win": 0.003,
+      "podium": 0.00965,
+      "points": 0.07605,
+      "dnf": 0.13344,
+      "expected": 17.078
+    },
+    {
+      "driver": "bottas",
+      "team": "cadillac",
+      "win": 0.0023,
+      "podium": 0.0082,
+      "points": 0.07225,
+      "dnf": 0.18015,
+      "expected": 17.375
+    }
+  ],
+  "baseline": [
+    "russell",
+    "antonelli",
+    "norris",
+    "piastri",
+    "hadjar",
+    "max_verstappen",
+    "leclerc",
+    "arvid_lindblad",
+    "hamilton",
+    "lawson",
+    "bearman",
+    "gasly",
+    "bortoleto",
+    "colapinto",
+    "rafael_camara",
+    "hulkenberg",
+    "sainz",
+    "albon",
+    "alonso",
+    "stroll",
+    "bottas",
+    "perez"
+  ],
+  "baseline_win": {
+    "russell": 0.5731033773005608,
+    "antonelli": 0.18074304042812303,
+    "norris": 0.09712526371760347,
+    "piastri": 0.05210030702732371,
+    "hadjar": 0.019939623677123892,
+    "max_verstappen": 0.013507487007083928,
+    "leclerc": 0.013507487007083928,
+    "arvid_lindblad": 0.007075350337043962,
+    "hamilton": 0.007075350337043962,
+    "lawson": 0.013507487007083928,
+    "bearman": 0.0006432136670039965,
+    "gasly": 0.007075350337043962,
+    "bortoleto": 0.0006432136670039965,
+    "colapinto": 0.0006432136670039965,
+    "rafael_camara": 0.0006432136670039965,
+    "hulkenberg": 0.0006432136670039965,
+    "sainz": 0.0006432136670039965,
+    "albon": 0.0006432136670039965,
+    "alonso": 0.0006432136670039965,
+    "stroll": 0.0006603660314574365,
+    "bottas": 0.004716900224695975,
+    "perez": 0.004716900224695975
+  }
+}

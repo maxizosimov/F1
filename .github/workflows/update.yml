@@ -1,0 +1,58 @@
+name: Update predictions
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-predictions
+
+jobs:
+  update:
+    # The schedule always uses the default branch; keep manual runs the same.
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/cache@v4
+        with:
+          path: .cache/f1
+          key: f1-${{ github.run_id }}
+          restore-keys: f1-
+      - run: pip install -r requirements.txt
+
+      # Predictions live on their own branch, so main only changes through PRs.
+      - name: Open the predictions branch
+        run: |
+          if git ls-remote --exit-code --heads origin predictions; then
+            git worktree add -B predictions ../records origin/predictions
+          else
+            git worktree add -b predictions ../records
+          fi
+
+      - run: python -m f1predict update --ledger ../records/ledger
+
+      - name: Save changes
+        working-directory: ../records
+        env:
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          git add ledger
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+            exit 0
+          fi
+          git config user.name "$OWNER"
+          git config user.email "$OWNER@users.noreply.github.com"
+          git commit -m "chore: update predictions"
+          git push origin predictions
