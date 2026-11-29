@@ -1,0 +1,46 @@
+{
+  "season": 2026,
+  "round": 22,
+  "race": "Qatar Grand Prix",
+  "stage": "post",
+  "model_version": "1",
+  "actual": [
+    "antonelli",
+    "russell",
+    "piastri",
+    "max_verstappen",
+    "norris",
+    "hamilton",
+    "leclerc",
+    "hadjar",
+    "lawson",
+    "bortoleto",
+    "bearman",
+    "hulkenberg",
+    "colapinto",
+    "gasly",
+    "sainz",
+    "rafael_camara",
+    "albon",
+    "perez",
+    "bottas",
+    "alonso",
+    "stroll",
+    "arvid_lindblad"
+  ],
+  "not_predicted": [],
+  "model": {
+    "winner": 0,
+    "podium": 2,
+    "mae": 2.272727272727273,
+    "spearman": 0.8565782044042913,
+    "winner_log_loss": 1.6844308914755306
+  },
+  "baseline": {
+    "winner": 0,
+    "podium": 2,
+    "mae": 2.272727272727273,
+    "spearman": 0.8396386222473179,
+    "winner_log_loss": 1.7106789225400296
+  }
+}
