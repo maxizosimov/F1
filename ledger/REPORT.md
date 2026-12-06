@@ -22,6 +22,35 @@ Races scored: 1
 |---|---|---|---:|---:|
 | 2026 Qatar Grand Prix | antonelli | no | 2/3 | 2.27 |
 
+## Waiting for result: 2026 Abu Dhabi Grand Prix (after qualifying)
+
+Saved 2026-12-06T00:04:00+00:00; race starts 2026-12-06T13:00:00+00:00.
+
+| # | Driver | Win | Podium | Points | Retire |
+|---:|---|---:|---:|---:|---:|
+| 1 | antonelli | 20.3% | 53.1% | 90.0% | 9.8% |
+| 2 | hadjar | 21.2% | 54.7% | 89.3% | 10.3% |
+| 3 | russell | 12.3% | 37.4% | 87.3% | 10.7% |
+| 4 | max_verstappen | 10.7% | 33.0% | 87.3% | 9.5% |
+| 5 | norris | 6.0% | 21.0% | 82.5% | 6.7% |
+| 6 | piastri | 6.6% | 21.8% | 82.3% | 7.7% |
+| 7 | hamilton | 6.2% | 20.6% | 81.8% | 6.7% |
+| 8 | leclerc | 4.4% | 15.0% | 71.6% | 11.4% |
+| 9 | lawson | 2.1% | 6.9% | 47.8% | 11.0% |
+| 10 | arvid_lindblad | 2.2% | 7.5% | 48.2% | 13.4% |
+| 11 | gasly | 1.7% | 5.5% | 38.5% | 11.9% |
+| 12 | hulkenberg | 1.4% | 4.6% | 34.4% | 11.0% |
+| 13 | colapinto | 0.9% | 3.7% | 30.2% | 12.5% |
+| 14 | bearman | 0.7% | 2.8% | 22.7% | 15.2% |
+| 15 | bortoleto | 0.6% | 2.6% | 21.7% | 13.1% |
+| 16 | sainz | 0.7% | 2.2% | 19.8% | 10.9% |
+| 17 | rafael_camara | 0.5% | 1.6% | 14.6% | 10.8% |
+| 18 | albon | 0.5% | 1.8% | 14.2% | 18.0% |
+| 19 | alonso | 0.4% | 1.5% | 12.2% | 15.8% |
+| 20 | stroll | 0.3% | 1.1% | 10.1% | 19.8% |
+| 21 | perez | 0.2% | 0.7% | 7.0% | 13.3% |
+| 22 | bottas | 0.2% | 0.8% | 6.6% | 17.9% |
+
 ## Waiting for result: 2026 Abu Dhabi Grand Prix (before qualifying)
 
 Saved 2026-12-03T02:15:33+00:00; race starts 2026-12-06T13:00:00+00:00.
