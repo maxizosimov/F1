@@ -8,8 +8,8 @@
     "max_verstappen",
     "piastri",
     "antonelli",
-    "norris",
     "russell",
+    "norris",
     "hamilton",
     "leclerc",
     "hadjar",
@@ -32,15 +32,15 @@
   "model": {
     "winner": 0,
     "podium": 1,
-    "mae": 2.8181818181818183,
-    "spearman": 0.8260869565217391,
+    "mae": 2.727272727272727,
+    "spearman": 0.8283455674760023,
     "winner_log_loss": 2.2363292972169804
   },
   "baseline": {
     "winner": 0,
     "podium": 1,
-    "mae": 2.727272727272727,
-    "spearman": 0.8125352907961604,
+    "mae": 2.6363636363636362,
+    "spearman": 0.8170525127046866,
     "winner_log_loss": 2.960627827015404
   }
 }
