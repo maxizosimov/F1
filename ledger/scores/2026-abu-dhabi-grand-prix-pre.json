@@ -1,0 +1,46 @@
+{
+  "season": 2026,
+  "round": 23,
+  "race": "Abu Dhabi Grand Prix",
+  "stage": "pre",
+  "model_version": "1",
+  "actual": [
+    "max_verstappen",
+    "piastri",
+    "antonelli",
+    "norris",
+    "russell",
+    "hamilton",
+    "leclerc",
+    "hadjar",
+    "gasly",
+    "bearman",
+    "colapinto",
+    "hulkenberg",
+    "lawson",
+    "sainz",
+    "rafael_camara",
+    "alonso",
+    "albon",
+    "stroll",
+    "perez",
+    "bortoleto",
+    "bottas",
+    "arvid_lindblad"
+  ],
+  "not_predicted": [],
+  "model": {
+    "winner": 0,
+    "podium": 2,
+    "mae": 2.6363636363636362,
+    "spearman": 0.83399209486166,
+    "winner_log_loss": 2.1332643483773426
+  },
+  "baseline": {
+    "winner": 0,
+    "podium": 2,
+    "mae": 2.6363636363636362,
+    "spearman": 0.83399209486166,
+    "winner_log_loss": null
+  }
+}
